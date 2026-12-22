@@ -8,7 +8,7 @@ This repository is a personal learning workspace containing study notes, lecture
 
 ## 📖 About This Repository
 
-This workspace is designed as both an active study environment and a long-term technical reference. Topics are explored in a **non-linear order** based on immediate interest and project needs, so folder numbers match the original course section numbers rather than appearing sequentially.
+This workspace is a **living repository** designed as both an active study environment and a long-term technical reference. I am **not learning the course in sequence** — this repo is continuously updated as I explore and complete different topics based on immediate interest and project needs. Folder numbers match the original course section numbers rather than appearing sequentially, so gaps simply reflect sections not yet added.
 
 ### How the Workspace Is Organized
 
@@ -20,13 +20,15 @@ Each numbered folder corresponds to a course section and typically combines two 
 ### What Is Covered
 
 #### 1. Python Engineering & Databases (Sections 14–17)
-- **SQLite3 Database Management (`14_Working with sqlite3`)** — Connecting to SQLite databases, executing CRUD queries, working with local `.db` files (`sales_data.db`, `test.db`), and assignment notebooks with complete solutions.
+- **SQLite3 Database Management (`14_Working with sqlite3`)** — Connecting to SQLite databases, executing CRUD queries, working with local `.db` files (`sales_data.db`, `test.db`, `backup.db`), and assignment notebooks with complete solutions.
 - **Logging in Python (`15_Logging in Python`)** — Log levels, custom formatters, file and stream handlers (`app.py`, `logs/logger.py`), generated log output samples (`.log`), multiple-logger configurations, and logging assignment questions and solutions.
 - **Concurrency (`16_Python multi Threading and Multi Processing`)** — Standalone Python scripts contrasting basic and advanced `threading` vs. `multiprocessing` patterns, including real-world examples for I/O-bound web scraping (`usecase_multithreading.py` using `requests` and `BeautifulSoup`) and CPU-bound factorial computation (`factorial_multiprocessing.py` using `multiprocessing.Pool`).
 - **Memory Management (`17_Memory Management with Python`)** — Jupyter notebook exploring Python reference counting, garbage collection, and memory management best practices.
 
-#### 2. Statistics & Feature Engineering (Sections 20 & 24)
+#### 2. Statistics, Probability & Feature Engineering (Sections 20–22 & 24)
 - **Statistics Foundations (`20_Gatting Started With Statistics`)** — Visual whiteboard notes and PDF reference guides covering population vs. sample, measures of central tendency, measures of dispersion, sample variance, standard deviation, variables and random variables, histograms, percentiles and quartiles, the 5-number summary, and correlation coefficients.
+- **Introduction to Probability (`21_Introduction to Probability`)** — Lecture PDFs covering core probability rules: the Addition Rule (`13-Probability+Addition+rule.pdf`) and the Multiplication Rule (`14-+Probability+Multiplication+Rule.pdf`).
+- **Probability Distribution Functions (`22_Probability Distribution Function for Data`)** — Comprehensive PDF notes on PDF/PMF/CDF, Bernoulli, Binomial, Poisson, Normal (Gaussian), Standard Normal & Z-score, Uniform, Log-Normal, Power Law, and Pareto distributions, plus the Central Limit Theorem and statistical estimates.
 - **Feature Engineering (`24_feature Engineering`)** — Notebooks covering why data is missing (MCAR, MAR, MNAR), missing-value imputation strategies (such as mean value imputation), and techniques for handling imbalanced datasets (including down-sampling).
 
 #### 3. Supervised Machine Learning & End-to-End Lifecycle (Sections 29, 31, 34, 35)
@@ -42,11 +44,13 @@ Each numbered folder corresponds to a course section and typically combines two 
 
 | Section | Directory | Focus Area | Highlights |
 | :---: | :--- | :--- | :--- |
-| 14 | `14_Working with sqlite3` | Python & Databases | SQLite3 notebook, assignment Q&A, `.db` files |
+| 14 | `14_Working with sqlite3` | Python & Databases | SQLite3 notebook, assignment Q&A, `.db` files (`sales_data.db`, `test.db`, `backup.db`) |
 | 15 | `15_Logging in Python` | Python Engineering | Custom loggers, handlers, multi-logger notebook, assignments |
 | 16 | `16_Python multi Threading and Multi Processing` | Concurrency | Threading/multiprocessing scripts, scraping & factorial use cases |
 | 17 | `17_Memory Management with Python` | Python Internals | Reference counting, garbage collection, best practices |
 | 20 | `20_Gatting Started With Statistics` | Statistics | 12 PDF/PNG visual guides (central tendency to correlation) |
+| 21 | `21_Introduction to Probability` | Probability | 2 PDF guides: Addition Rule & Multiplication Rule |
+| 22 | `22_Probability Distribution Function for Data` | Probability Distributions | 12 PDF guides (PDF/PMF/CDF, major distributions, CLT & estimates) |
 | 24 | `24_feature Engineering` | Preprocessing | Missing value mechanisms/imputation, imbalanced datasets |
 | 29 | `29_Steps By Step Project Implementation With LifeCycle OF ML Project` | Regression & MLOps | Simple/multiple regression, Algerian Forest Fires project & Flask app |
 | 31 | `31_support vector machines` | Supervised ML | SVC, kernels (linear/poly/RBF/sigmoid), SVR + `GridSearchCV` |
@@ -77,8 +81,9 @@ AI-ML by Krish Naik/
 ├── 14_Working with sqlite3/
 │   ├── Module_SQLite3_Assignments_Questions.ipynb
 │   ├── Module_SQLite3_Assignments_Solution.ipynb
-│   ├── sqlite3.ipynb
+│   ├── backup.db
 │   ├── sales_data.db
+│   ├── sqlite3.ipynb
 │   └── test.db
 ├── 15_Logging in Python/
 │   ├── logs/
@@ -114,6 +119,22 @@ AI-ML by Krish Naik/
 │   ├── 11-Percentiles+And+Quartiles.pdf
 │   ├── 12-5+number+summary.pdf
 │   └── 13_Correlation+And+Coefficient.pdf
+├── 21_Introduction to Probability/
+│   ├── 13-Probability+Addition+rule.pdf
+│   └── 14-+Probability+Multiplication+Rule.pdf
+├── 22_Probability Distribution Function for Data/
+│   ├── 2-finalpdf,pmf,cdf.pdf
+│   ├── 3-Bernoulli+Distribution.pdf
+│   ├── 4-Binomial+Distribution.pdf
+│   ├── 5-Poisson+Distribution.pdf
+│   ├── 6-Normal+Guassian+Distribution.pdf
+│   ├── 7-Standard+Normal+Distribution+And+Z+score.pdf
+│   ├── 8-Uniform+Distribution.pdf
+│   ├── 9-Log+Normal+Distribution.pdf
+│   ├── 10-Power+Law+Distribution.pdf
+│   ├── 11-Pareto+Distribution.pdf
+│   ├── 12-Central+Limit+Theorem.pdf
+│   └── 13-Estimates.pdf
 ├── 24_feature Engineering/
 │   ├── 1.0-+Handling+Missing+values+(1).ipynb
 │   ├── 1.0.ipynb
@@ -188,13 +209,13 @@ AI-ML by Krish Naik/
 
 The root `requirements.txt` manages the full learning environment, including:
 
-| Category | Libraries (pinned in `requirements.txt`) |
+| Category | Libraries (minimum versions in `requirements.txt`) |
 | :--- | :--- |
-| **Data & Numerical Computing** | `numpy==2.5.2`, `pandas==3.0.5`, `scipy==1.18.0`, `openpyxl==3.1.5` |
-| **Machine Learning** | `scikit-learn==1.9.0`, `joblib==1.5.3` |
-| **Visualization** | `matplotlib==3.11.1`, `seaborn==0.13.2`, `plotly==6.9.0` |
-| **Web & Scraping** | `Flask==3.1.3`, `Jinja2==3.1.6`, `requests==2.34.2`, `beautifulsoup4==4.15.0` |
-| **Interactive Notebooks** | `jupyterlab==4.6.3`, `notebook==7.6.2`, `ipykernel==7.3.0`, `ipython==9.16.1` |
+| **Data & Numerical Computing** | `numpy>=2.5.5`, `pandas>=3.1.2`, `scipy>=1.18.1`, `openpyxl>=3.1.5` |
+| **Machine Learning** | `scikit-learn>=1.10.0`, `joblib>=1.6.0` |
+| **Visualization** | `matplotlib>=3.11.2`, `seaborn>=0.13.2`, `plotly>=7.2.0` |
+| **Web & Scraping** | `Flask>=3.1.3`, `Jinja2>=3.1.6`, `requests>=2.34.2`, `beautifulsoup4>=4.15.0` |
+| **Interactive Notebooks** | `jupyterlab>=4.7.0`, `notebook>=7.7.0`, `ipykernel>=7.4.0`, `ipython>=9.19.1` |
 
 *(The `web app/` folder maintains its own minimal `requirements.txt` pinned specifically for deploying the Flask app.)*
 
@@ -246,6 +267,6 @@ The root `requirements.txt` manages the full learning environment, including:
 
 ## 📝 Notes & Conventions
 
-- **Non-sequential numbering:** Folder prefixes reflect the Udemy course section numbers; gaps indicate sections not yet added to this repository.
+- **Non-sequential, evolving repository:** I am not progressing through the course strictly in order. Folder prefixes follow the original Udemy course section numbers, and new folders or notebooks are added continuously as I jump to and study each topic.
 - **Original vs. personal notebooks:** Files containing `by_sir` or `+`-separated names are course reference notebooks/PDFs, while simpler filenames (e.g., `SVC.ipynb`, `SVR.ipynb`, `1_basic_linear_regression.ipynb`) are personal practice implementations.
 - **Embedded sub-repo:** `29_Steps By Step Project Implementation With LifeCycle OF ML Project/web app/` contains its own standalone README, `requirements.txt`, and deployment setup for PythonAnywhere.
