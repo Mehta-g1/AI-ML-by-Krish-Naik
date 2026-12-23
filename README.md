@@ -8,7 +8,7 @@ This repository is a personal learning workspace containing study notes, lecture
 
 ## 📖 About This Repository
 
-This workspace is a **living repository** designed as both an active study environment and a long-term technical reference. I am **not learning the course in sequence** — this repo is continuously updated as I explore and complete different topics based on immediate interest and project needs. Folder numbers match the original course section numbers rather than appearing sequentially, so gaps simply reflect sections not yet added.
+This workspace is a **living repository** designed as both an active study environment and a long-term technical reference. I am **not learning the course in sequence** — this repo is continuously updated as I explore and complete different topics based on immediate interest and project needs. The local workspace has a folder for every one of the course's 64 sections, using the original section numbers and titles. Empty folders are intentionally not tracked by Git, so they will not appear on GitHub until they contain files.
 
 ### How the Workspace Is Organized
 
@@ -45,6 +45,8 @@ Each numbered folder corresponds to a course section and typically combines two 
 
 ### Module Summary
 
+The table below highlights modules that currently have study materials in the repository; it is not the complete course section list.
+
 | Section | Directory | Focus Area | Highlights |
 | :---: | :--- | :--- | :--- |
 | 14 | `14_Working with sqlite3` | Python & Databases | SQLite3 notebook, assignment Q&A, `.db` files (`sales_data.db`, `test.db`, `backup.db`) |
@@ -61,6 +63,77 @@ Each numbered folder corresponds to a course section and typically combines two 
 | 34 | `34_Descision Tree Classifier and Regressor` | Supervised ML | Classifier/regressor PDFs, Iris tuning, Diabetes prediction |
 | 35 | `35_Random Forest Machine Learning` | Ensemble Learning | OOB evaluation & RF regression PDFs, `Travel.csv`, Holiday Package notebook (in progress) |
 | 47 | `47_Git for beginners` | Version Control | Git workflow notebooks and cheat sheet PDF |
+
+### Complete Course Section Folder Index
+
+These are the local folder names corresponding to the Udemy curriculum. GitHub only displays folders that contain tracked files; empty folders remain local until study materials are added.
+
+| Section | Folder |
+| :---: | :--- |
+| 1 | `1_Getting Started` |
+| 2 | `2_Python Programming Language` |
+| 3 | `3_Python Control Flow` |
+| 4 | `4_Inbuilt Data Structures In Python` |
+| 5 | `5_Functions In Python` |
+| 6 | `6_Function Practice Question` |
+| 7 | `7_Inbuilt Data Structure - Practice Question` |
+| 8 | `8_Importing Creating Modules And Packages` |
+| 9 | `9_File Handling In Python` |
+| 10 | `10_Exception Handling In Python` |
+| 11 | `11_OOPS Concepts With Classes And Objects` |
+| 12 | `12_Advance Python` |
+| 13 | `13_Data Analysis With Python` |
+| 14 | `14_Working with sqlite3` |
+| 15 | `15_Logging in Python` |
+| 16 | `16_Python multi Threading and Multi Processing` |
+| 17 | `17_Memory Management with Python` |
+| 18 | `18_Getting Started With Flask Framework` |
+| 19 | `19_Getting Started with Streamlit Web Framework` |
+| 20 | `20_Gatting Started With Statistics` |
+| 21 | `21_Introduction to Probability` |
+| 22 | `22_Probability Distribution Function for Data` |
+| 23 | `23_Inferential Statistics` |
+| 24 | `24_feature Engineering` |
+| 25 | `25_Exploratory Data Analysis and Feature Engineering` |
+| 26 | `26_Introduction To Machine Learning` |
+| 27 | `27_Understanding Complete Linear Regression Indepth Intuition And Practicals` |
+| 28 | `28_Ridge,Lasso And ElasticNet ML ALgorithms` |
+| 29 | `29_Steps By Step Project Implementation With LifeCycle OF ML Project` |
+| 30 | `30_Logistic Regression` |
+| 31 | `31_support vector machines` |
+| 32 | `32_Naive Bayes Theorem` |
+| 33 | `33_K Nearest Neighbour ML Algorithm` |
+| 34 | `34_Descision Tree Classifier and Regressor` |
+| 35 | `35_Random Forest Machine Learning` |
+| 36 | `36_Adaboost Machine Learning Algorithm` |
+| 37 | `37_Gradient Boosting` |
+| 38 | `38_Xgboost Machine Learning Algorithms` |
+| 39 | `39_Unsupervised Machine Learning` |
+| 40 | `40_PCA` |
+| 41 | `41_K Means Clustering Unsupervised ML` |
+| 42 | `42_Hierarichal Clustering` |
+| 43 | `43_DBSCAN Clustering` |
+| 44 | `44_Silhoutte Clustering` |
+| 45 | `45_Anomaly Detection Machine Learning Algorithms` |
+| 46 | `46_Dockers For Beginners` |
+| 47 | `47_Git for beginners` |
+| 48 | `48_End To End Machine Learning Project With AWS,Azure Deployment` |
+| 49 | `49_End To End MLOPS Projects With ETL Pipelines- Building Network Security System` |
+| 50 | `50_MLFlow Dagshub and BentoML-Complete ML Project Lifecycle` |
+| 51 | `51_NLP for Machine Learning` |
+| 52 | `52_Deep Learning` |
+| 53 | `53_End to End Deep Learning Project Using ANN` |
+| 54 | `54_NLP With Deep Learning` |
+| 55 | `55_Simple RNN Indepth Intuition` |
+| 56 | `56_End To End Deep Learning Project With Simple RNN` |
+| 57 | `57_LSTM And GRU RNN Indepth Intuition` |
+| 58 | `58_LSTM And GRU End To End Deep Learning Project- Predicting Next Word` |
+| 59 | `59_Bidirectional RNN Architecture And Indepth Intuition` |
+| 60 | `60_Encoder Decoder -Sequence To Sequence Architecture` |
+| 61 | `61_Attention Mechanism- Seq2Seq Networks` |
+| 62 | `62_Transformers` |
+| 63 | `63_Claude Code- Vibe Coding For Developers` |
+| 64 | `64_Role Play` |
 
 ---
 
@@ -211,7 +284,7 @@ AI-ML by Krish Naik/
 └── requirements.txt                          # Full workspace Python dependencies
 ```
 
-> **Note:** Local environment folders (such as `.myenv/`) and notebook/Python caches (`.ipynb_checkpoints/`, `__pycache__/`) are omitted from the tree above. Folder and file names are preserved exactly as they appear on disk.
+> **Note:** The tree above shows representative tracked files, not every local section directory. Empty section folders, local environment folders (such as `.myenv/`), and notebook/Python caches (`.ipynb_checkpoints/`, `__pycache__/`) are omitted. Git does not track empty folders; add files to a section before expecting it to appear on GitHub.
 
 ---
 
@@ -288,6 +361,6 @@ Streamlit will provide a local URL, usually `http://localhost:8501`. To try the 
 
 ## 📝 Notes & Conventions
 
-- **Non-sequential, evolving repository:** I am not progressing through the course strictly in order. Folder prefixes follow the original Udemy course section numbers, and new folders or notebooks are added continuously as I jump to and study each topic.
+- **Non-sequential, evolving repository:** I am not progressing through the course strictly in order. Folder prefixes follow the Udemy course section numbers. Empty section folders are local-only; they become visible to Git/GitHub when they contain files.
 - **Original vs. personal notebooks:** Files containing `by_sir` or `+`-separated names are course reference notebooks/PDFs, while simpler filenames (e.g., `SVC.ipynb`, `SVR.ipynb`, `1_basic_linear_regression.ipynb`) are personal practice implementations.
 - **Embedded sub-repo:** `29_Steps By Step Project Implementation With LifeCycle OF ML Project/web app/` contains its own standalone README, `requirements.txt`, and deployment setup for PythonAnywhere.
