@@ -25,6 +25,9 @@ Each numbered folder corresponds to a course section and typically combines two 
 - **Concurrency (`16_Python multi Threading and Multi Processing`)** — Standalone Python scripts contrasting basic and advanced `threading` vs. `multiprocessing` patterns, including real-world examples for I/O-bound web scraping (`usecase_multithreading.py` using `requests` and `BeautifulSoup`) and CPU-bound factorial computation (`factorial_multiprocessing.py` using `multiprocessing.Pool`).
 - **Memory Management (`17_Memory Management with Python`)** — Jupyter notebook exploring Python reference counting, garbage collection, and memory management best practices.
 
+#### 1B. Streamlit Web Applications (Section 19)
+- **Streamlit Fundamentals (`19_Getting Started with Streamlit Web Framework`)** — Introductory notebook and scripts covering app titles and text, Pandas DataFrames, Streamlit charts, text inputs, sliders, select boxes, and CSV file uploads.
+
 #### 2. Statistics, Probability & Feature Engineering (Sections 20–22 & 24)
 - **Statistics Foundations (`20_Gatting Started With Statistics`)** — Visual whiteboard notes and PDF reference guides covering population vs. sample, measures of central tendency, measures of dispersion, sample variance, standard deviation, variables and random variables, histograms, percentiles and quartiles, the 5-number summary, and correlation coefficients.
 - **Introduction to Probability (`21_Introduction to Probability`)** — Lecture PDFs covering core probability rules: the Addition Rule (`13-Probability+Addition+rule.pdf`) and the Multiplication Rule (`14-+Probability+Multiplication+Rule.pdf`).
@@ -48,6 +51,7 @@ Each numbered folder corresponds to a course section and typically combines two 
 | 15 | `15_Logging in Python` | Python Engineering | Custom loggers, handlers, multi-logger notebook, assignments |
 | 16 | `16_Python multi Threading and Multi Processing` | Concurrency | Threading/multiprocessing scripts, scraping & factorial use cases |
 | 17 | `17_Memory Management with Python` | Python Internals | Reference counting, garbage collection, best practices |
+| 19 | `19_Getting Started with Streamlit Web Framework` | Web UI Development | Streamlit intro app, widgets, charts, and CSV uploads |
 | 20 | `20_Gatting Started With Statistics` | Statistics | 12 PDF/PNG visual guides (central tendency to correlation) |
 | 21 | `21_Introduction to Probability` | Probability | 2 PDF guides: Addition Rule & Multiplication Rule |
 | 22 | `22_Probability Distribution Function for Data` | Probability Distributions | 12 PDF guides (PDF/PMF/CDF, major distributions, CLT & estimates) |
@@ -106,6 +110,12 @@ AI-ML by Krish Naik/
 │   └── usecase_multithreading.py
 ├── 17_Memory Management with Python/
 │   └── memory_manage.ipynb
+├── 19_Getting Started with Streamlit Web Framework/
+│   ├── app.py                                  # Basic Streamlit title, text, DataFrame, and chart example
+│   ├── classification.py                       # Classification app practice
+│   ├── streamlit.ipynb                         # Streamlit fundamentals notebook
+│   ├── uploaded_data.csv                       # Sample CSV uploaded through the app
+│   └── widgets.py                              # Text input, slider, select box, and file uploader examples
 ├── 20_Gatting Started With Statistics/
 │   ├── 1_Whiteboard.png
 │   ├── 3-PopulationVSsample#01.png
@@ -214,7 +224,7 @@ The root `requirements.txt` manages the full learning environment, including:
 | **Data & Numerical Computing** | `numpy>=2.5.5`, `pandas>=3.1.2`, `scipy>=1.18.1`, `openpyxl>=3.1.5` |
 | **Machine Learning** | `scikit-learn>=1.10.0`, `joblib>=1.6.0` |
 | **Visualization** | `matplotlib>=3.11.2`, `seaborn>=0.13.2`, `plotly>=7.2.0` |
-| **Web & Scraping** | `Flask>=3.1.3`, `Jinja2>=3.1.6`, `requests>=2.34.2`, `beautifulsoup4>=4.15.0` |
+| **Web, UI & Scraping** | `Streamlit>=1.69.0`, `Flask>=3.1.3`, `Jinja2>=3.1.6`, `requests>=2.34.2`, `beautifulsoup4>=4.15.0` |
 | **Interactive Notebooks** | `jupyterlab>=4.7.0`, `notebook>=7.7.0`, `ipykernel>=7.4.0`, `ipython>=9.19.1` |
 
 *(The `web app/` folder maintains its own minimal `requirements.txt` pinned specifically for deploying the Flask app.)*
@@ -262,6 +272,17 @@ The root `requirements.txt` manages the full learning environment, including:
    python application.py
    ```
 4. **Open in browser**: `http://127.0.0.1:5000/` (prediction form at `/predictdata`).
+
+### 3. Running a Streamlit Example
+
+From the repository root:
+
+```bash
+cd "19_Getting Started with Streamlit Web Framework"
+streamlit run app.py
+```
+
+Streamlit will provide a local URL, usually `http://localhost:8501`. To try the widgets and CSV uploader, run `streamlit run widgets.py` instead.
 
 ---
 
